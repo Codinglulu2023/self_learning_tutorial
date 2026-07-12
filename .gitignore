@@ -1,0 +1,37 @@
+# Ignore everything by default.
+/*
+
+# Repository files that may be committed.
+!/.gitignore
+!/README.md
+!/requirements.txt
+
+# Tutorial notebook.
+!/notebooks/
+/notebooks/*
+!/notebooks/nonhome_discharge_tutorial.ipynb
+
+# Source files.
+!/src/
+/src/*
+!/src/*.py
+!/src/pdf.css
+
+# Selected generated outputs.
+!/outputs/
+/outputs/*
+!/outputs/figures/
+/outputs/figures/*
+!/outputs/figures/*.png
+!/outputs/tables/
+/outputs/tables/*
+!/outputs/tables/*.csv
+
+# Data archives, databases, and serialized models are never committed.
+*.zip
+*.csv.gz
+*.parquet
+*.duckdb
+*.db
+*.joblib
+*.pkl

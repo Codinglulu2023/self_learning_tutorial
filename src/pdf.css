@@ -1,0 +1,43 @@
+@page {
+  size: Letter;
+  margin: 0.55in 0.6in 0.65in;
+  @bottom-center {
+    content: counter(page);
+    font-family: Arial, sans-serif;
+    font-size: 8pt;
+    color: #666;
+  }
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 9.5pt;
+  line-height: 1.35;
+  color: #202124;
+}
+
+h1 { font-size: 24pt; margin-top: 0; }
+h2 { font-size: 17pt; margin-top: 20pt; break-after: avoid; }
+h3 { font-size: 13pt; break-after: avoid; }
+
+.jp-Cell, .cell { break-inside: avoid; }
+.jp-InputArea, .input_area { break-inside: auto; }
+
+pre, code {
+  font-family: "Courier New", monospace;
+  font-size: 7.5pt;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+pre {
+  background: #f4f5f7;
+  border-left: 3px solid #3d8dff;
+  padding: 7pt;
+}
+
+img, svg { max-width: 100%; height: auto; }
+table { font-size: 8pt; border-collapse: collapse; }
+th, td { border: 0.5pt solid #bbb; padding: 3pt 4pt; }
+
+.jp-OutputPrompt, .jp-InputPrompt, .prompt { color: #777; font-size: 7pt; }
